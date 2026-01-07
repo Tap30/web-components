@@ -17,6 +17,7 @@
     // missing `dist` makes tsc believe it is up to date and emit NOTHING.
     "incremental": false,
     "declaration": true,
-    "noEmitOnError": true
+    "noEmitOnError": true,
+    "jsx": "react"
   }
 }
